@@ -1,41 +1,64 @@
-## Profile
+# SELVAKUMAR MUTHUBARATHI
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=selvakumarm-html"><img src="https://www.gitskins.com/api/section/hero?username=selvakumarm-html&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F314326795%3Fu%3Dda7044e6001934d21f4526a6c5013754a2294736%26v%3D4" alt="selvakumarm-html hero visual" /></a>
+### Information Technology Student | Aspiring Backend & Systems Engineer
+
+<p align="left">
+  <a href="https://github.com/selvakumarm-html">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Backend%20%26%20Systems-white?style=flat-square" />
+  <img src="https://img.shields.io/badge/Status-Always%20Learning-8A8A8A?style=flat-square" />
 </p>
 
-**Selvakumar Muthubarathi** · Backend or systems engineer
+---
 
-## About
+## 01 / INTRODUCTION
 
-> Im selvakumar
+I'm Selvakumar, an Information Technology student interested in software development, computer systems and the engineering behind technology.
 
-- 👥 **2** followers · **1** following
+I believe in learning fundamentals, solving practical problems and building things that serve a purpose.
 
-*Small, useful work over vague claims.*
+Currently developing my technical foundation with a focus on backend engineering and systems.
 
-## Stack
+## 02 / TECHNICAL FOUNDATION
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+| Area | Technologies / Skills |
+|:---|:---|
+| Programming | C, C++ |
+| Scripting | Python |
+| Web Fundamentals | PHP |
+| Networking | Computer Networking Fundamentals |
+| Systems | PC Troubleshooting & System Maintenance |
+| Current Interests | Backend Development, Databases, System Design |
 
-## Signals
+## 03 / CURRENT DIRECTION
 
-<table>
-<tr><td align="center"><b>9</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>19</b><br/><sub>contributions</sub></td></tr>
-</table>
+- Strengthening programming and problem-solving fundamentals.
+- Exploring backend development and database technologies.
+- Understanding how operating systems and networks work.
+- Developing practical projects and improving code quality.
 
-## Projects
+## 04 / GITHUB ACTIVITY
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=selvakumarm-html&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F314326795%3Fu%3Dda7044e6001934d21f4526a6c5013754a2294736%26v%3D4" alt="selvakumarm-html projects visual" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=selvakumarm-html&show_icons=true&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=FFFFFF&text_color=9CA3AF&icon_color=FFFFFF" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=selvakumarm-html&hide_border=true&theme=github-dark&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF" />
 </p>
 
-## Contact
+## 05 / PROJECTS
+
+A collection of experiments, learning projects and practical implementations.
+
+Explore my repositories:
+
+[**→ Browse all repositories**](https://github.com/selvakumarm-html?tab=repositories)
+
+## 06 / CONNECT
+
+[GitHub](https://github.com/selvakumarm-html)
+
+---
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=selvakumarm-html&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F314326795%3Fu%3Dda7044e6001934d21f4526a6c5013754a2294736%26v%3D4" alt="selvakumarm-html social visual" />
+  <sub>Less noise. More substance. Better engineering.</sub>
 </p>
-
-<a href="https://github.com/selvakumarm-html">GitHub</a>
-
-<p align="center"><sub>Selvakumar Muthubarathi · <a href="https://www.gitskins.com/readme-generator?template=community-ashish-singh-chauhan-vfvk">Ashish Singh Chauhan</a> template by <a href="https://www.gitskins.com/creators/ashish11-cyber">@ashish11-cyber</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=selvakumarm-html">GitSkins</a></sub></p>
