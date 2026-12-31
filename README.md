@@ -1,124 +1,83 @@
- <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=250&color=0:080B12,50:101C32,100:080B12&text=RAV.&fontSize=90&fontColor=FFFFFF&fontAlignY=42&desc=ENGINEERING%20THE%20UNKNOWN&descSize=14&descColor=8DA9D6&descAlignY=68&animation=fadeIn" />
+<!-- HEADER WAVE -->
+<div align="center">
 
-# SELVAKUMAR MUTHUBARATHI
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142B52,100:2563EB&height=180&section=header&text=SELVAKUMAR&fontSize=48&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=INFORMATION%20TECHNOLOGY&descAlignY=62&descColor=93C5FD&descSize=14"/>
 
-**INFORMATION TECHNOLOGY · BACKEND · SYSTEMS**
+### Building skills. Creating possibilities.
 
-[GitHub](https://github.com/selvakumarm-html) · [LeetCode](https://leetcode.com/u/selvakumarM301/) · [Instagram](https://www.instagram.com/prnz_rvn)
+**Backend Development | Systems | Software Engineering**
 
-*Quietly building. Constantly evolving.*
+<br/>
+
+<a href="https://github.com/selvakumarm-html">
+<img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://leetcode.com/u/selvakumarM301/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+</a>
+<a href="https://www.instagram.com/prnz_rvn">
+<img src="https://img.shields.io/badge/Instagram-Profile-161B22?style=for-the-badge&logo=instagram&logoColor=E4405F"/>
+</a>
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="58%" valign="top">
+## About Me
 
-### THE PERSON BEHIND THE CODE
+I'm **Selvakumar Muthubarathi**, an Information Technology student passionate about programming, backend development and computer systems.
 
-I'm Selvakumar, an Information Technology student interested in the architecture behind software, computer systems and modern technology.
+Interested in understanding technology, solving problems and building practical solutions.
 
-I enjoy exploring how things work, understanding their underlying logic and turning concepts into practical implementations.
-
-My journey is currently focused on developing strong engineering fundamentals.
-
-</td>
-<td width="42%" valign="top">
-
-### CURRENT PROFILE
-
-**DISCIPLINE**
-
-Information Technology
-
-**DIRECTION**
-
-Backend & Systems
-
-**FOUNDATION**
-
-C · C++ · Python · PHP
-
-**MINDSET**
-
-Understand. Experiment. Improve.
-
-</td>
-</tr>
-</table>
-
-## 01 — TECHNICAL UNIVERSE
+## Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,php,git,github,vscode,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,php,git,github,vscode,linux&theme=dark"/>
 
 </div>
 
-| Domain | Focus |
-|:--|:--|
-| Programming | C, C++, Python, PHP |
-| Development | Backend engineering |
-| Systems | Operating systems, computer fundamentals |
-| Networking | Network configuration and fundamentals |
-| Data | SQL and database concepts |
-| Tools | Git, GitHub, VS Code |
+## Currently Exploring
 
-## 02 — CURRENT EXPEDITIONS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**/ 01 — SOFTWARE**
-
-Exploring the foundations of software development.
-
-- Programming logic
-- Data structures
-- Application development
-
-</td>
-<td width="50%" valign="top">
-
-**/ 02 — SYSTEMS**
-
-Understanding the technology beneath applications.
-
-- Operating systems
+- Backend development
+- Data structures and algorithms
 - Computer networking
-- System architecture
+- Database management
+- Software engineering
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+## Featured Repositories
 
-**/ 03 — BACKEND**
+<div align="center">
 
-Learning how applications communicate and process information.
+<a href="https://github.com/selvakumarm-html?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-- Server-side programming
-- APIs
-- Database integration
+</div>
 
-</td>
-<td width="50%" valign="top">
+## GitHub Statistics
 
-**/ 04 — PROBLEM SOLVING**
+<div align="center">
 
-Developing logical thinking through coding challenges.
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=selvakumarm-html&show_icons=true&hide_border=true&theme=github_dark"/>
 
-- Algorithmic thinking
-- LeetCode practice
-- Programming fundamentals
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=selvakumarm-html&layout=compact&hide_border=true&theme=github_dark"/>
 
-</td>
-</tr>
-</table>
+</div>
 
-## 03 — SELECTED
+---
+
+<div align="center">
+
+### Let's Connect.
+
+[GitHub](https://github.com/selvakumarm-html) · [LeetCode](https://leetcode.com/u/selvakumarM301/) · [Instagram](https://www.instagram.com/prnz_rvn)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:142B52,100:0D1117&height=100&section=footer"/>
+
+**SELVA KUMAR MUTHUBARATHI**
+
+<sub>Learn continuously. Build meaningfully.</sub>
+
+</div>
